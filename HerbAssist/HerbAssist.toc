@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: HerbAssist
+## Notes: A configurable close-range visual cue for the selected herb.
+## Version: 0.1.31
+## IconTexture: Interface\Icons\INV_Misc_Herb_07
+## SavedVariables: HerbAssistDB
+
+GoldSparkle.lua
+Markers.lua
+Options.lua
+Detection.lua
